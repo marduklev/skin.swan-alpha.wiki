@@ -1,10 +1,7 @@
-Welcome to the skin.swan-alpha wiki!
+# [skin.swan-alpha](https://github.com/marduklev/skin.swan-alpha)
+<img src='https://github.com/marduklev/skin.swan-alpha/resources/fanart.jpg'>
 
-TEST LAYOUT
-
-
-# (skin.swan-alpha)[https://github.com/marduklev/skin.swan-alpha]
-<img src='./resources/fanart.jpg'>
+![SKIN SWAN](https://github.com/marduklev/skin.swan-alpha/resources/fanart.jpg)
 
 wiki https://github.com/marduklev/skin.swan-alpha.wiki.git
 
@@ -33,10 +30,6 @@ The skins comes with prefefined Color Themes which can be choosen the usual way.
   *( which can be enabled in the Custom Color Skinsettings Section )*
  
  
-# A
-
- 
- 
 # BACKGROUNDBUILING
 
 The Backgroundbuilding is broken down as follows,
@@ -51,9 +44,9 @@ The Backgroundbuilding is broken down as follows,
   *optional : show rotating extra fanart - background artwork setting section*
   *optional : prefer animated fanart if available*
   
-  > NOTE: (music check this link)[https://kodi.wiki/view/Music_artwork]    (movie check this link)[https://kodi.wiki/view/Movie_artwork] and adjust your *advancedsetting.xml* bar.
+  > NOTE: [music check this link](https://kodi.wiki/view/Music_artwork)   [movie check this link](https://kodi.wiki/view/Movie_artwork) and adjust your *advancedsetting.xml* bar.
      
-  > NOTE: i recommend using (artwork beef addon)[https://forum.kodi.tv/showthread.php?tid=258886] , which is also supported in the skin (musicinfo,videoinfo,settings section)
+  > NOTE: i recommend using [artwork beef addon](https://forum.kodi.tv/showthread.php?tid=258886), which is also supported in the skin (musicinfo,videoinfo,settings section)
   
   *  there are 2 options HOW color (background layer2 color ) will be applied here 
  	 ** a) try to tint the image itself, not recommended if using 'show fanart'
